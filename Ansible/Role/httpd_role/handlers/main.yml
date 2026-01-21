@@ -1,8 +1,0 @@
----
-# handlers file for deploy_httpd
-- name: restart httpd
-  service:
-    name: "{{ httpd_service_name }}"
-    state: restarted
-    enabled: yes
-
